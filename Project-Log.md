@@ -64,3 +64,8 @@ Summary:
   1. Finished Peer Review of 3 other teams
   2. Discussed current progress and future work based on 
 feedback from other teams.
+
+## 8 June
+Group Meeting: 2X 1.5h (6:00pm to 7:30pm)
+Summary:
+1. Discussed additional features, looked through peer review and decided how to improve our software engineering documentation.
