@@ -1,3 +1,11 @@
+Other Milestone 1 requirements 
+- [Milestone 1 Poster](https://github.com/ChubbsBunns/Kakilang/wiki/Milestone-1#milestone-1-poster)  
+- [Milestone 1 Video](https://github.com/ChubbsBunns/Kakilang/wiki/Milestone-1#milestone-1-video)
+- [Project Log](https://github.com/ChubbsBunns/Kakilang/wiki/Project-Log)
+
+
+# README
+
 ## **Proposal for Orbital 2022**
 
 ### **Team Name:** 
@@ -159,3 +167,18 @@ Registration page
 Side Bar example  
 
 ![SideBar](https://user-images.githubusercontent.com/55905659/172663620-1b99c9f0-89e1-4552-912e-db27e93b5ec5.png)
+
+---
+
+# Milestone 1 Poster
+
+![Poster Milestone 1](https://user-images.githubusercontent.com/55905659/172664827-6b6fce28-59bb-4958-a6fb-48be74efe757.png)
+
+---
+
+# Milestone 1 Video
+
+[![Milestone 1 Video](https://user-images.githubusercontent.com/55905659/172667025-4db653d5-aafe-424b-ac58-51d564124991.png)](https://drive.google.com/file/d/12YTQUJdMFXLgfIaCTRqsrqByYFFF1jJI/view)
+
+
+
