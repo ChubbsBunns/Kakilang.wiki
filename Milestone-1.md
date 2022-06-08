@@ -127,35 +127,35 @@ Which provides a list of people for one to interact with. It will display a list
 mode of communication (e.g. email/telehandle as most people in uni use
 telegram as a mode of communication) as shown below.
 
-[[https://github.com/ChubbsBunns/Kakilang/blob/main/Mockups%20and%20references/For%20Video/2nd%20Part/9.png]]
+![Picture of a profile page](https://user-images.githubusercontent.com/55905659/172663377-22f990aa-3897-43b6-a5cf-c8cfc53bda47.png)
 
 
 ### A **Message system** 
 
 Which allows users to message to other users individually and in groups.
 
-[[https://github.com/ChubbsBunns/Kakilang/blob/main/Mockups%20and%20references/For%20Video/2nd%20Part/10.png]]
+![Picture of Chats](https://user-images.githubusercontent.com/55905659/172662469-1cf048f7-1712-4741-b279-995b3696aa8f.png)
 
-[[https://github.com/ChubbsBunns/Kakilang/blob/main/Mockups%20and%20references/For%20Video/2nd%20Part/8.png]]
+![Picture of One Chat](https://user-images.githubusercontent.com/55905659/172663146-dfb4e855-e8b7-4e5d-9b88-56ca115808be.png)
 
-[[https://github.com/ChubbsBunns/Kakilang/blob/main/Mockups%20and%20references/For%20Video/2nd%20Part/12.png]]
+![Picture of Group Chat](https://user-images.githubusercontent.com/55905659/172662985-09b841db-1eeb-4742-8e0c-080837ffcdae.png)
 
 ### **Integration with Social Media/NUSMODS**
 
-Which allows users to have integrated functionality from other useful website
+This allows users to have integrated functionality from other useful websites
 
-[[https://github.com/ChubbsBunns/Kakilang/blob/main/Mockups%20and%20references/For%20Video/2nd%20Part/11.png]]
+![Picture of NUSMODs](https://user-images.githubusercontent.com/55905659/172662770-b454c536-1636-49ec-908f-b13e487d561e.png)
 
 The **technical proof** is as shown below:  
 
 Login page  
 
-[[https://github.com/ChubbsBunns/Kakilang/blob/main/Mockups%20and%20references/LoginPage.PNG]]
+![LoginPage](https://user-images.githubusercontent.com/55905659/172663508-eae0c5bb-e938-4b81-8782-214ed05ccf1c.png)
 
 Registration page  
 
-[[https://github.com/ChubbsBunns/Kakilang/blob/main/Mockups%20and%20references/RegisterPage.PNG]]
+![RegisterPage](https://user-images.githubusercontent.com/55905659/172663566-f7efa085-c1df-423d-aece-9f3678b37128.png)
 
 Side Bar example  
 
-[[https://github.com/ChubbsBunns/Kakilang/blob/main/Mockups%20and%20references/SideBar.png]]
+![SideBar](https://user-images.githubusercontent.com/55905659/172663620-1b99c9f0-89e1-4552-912e-db27e93b5ec5.png)
