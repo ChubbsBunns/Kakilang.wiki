@@ -69,3 +69,16 @@ feedback from other teams.
 Group Meeting: 2X 1.5h (6:00pm to 7:30pm)
 Summary:
 1. Discussed additional features, looked through peer review and decided how to improve our software engineering documentation.
+
+## 9 June
+William: 4h (2pm to 6pm)
+Summary:
+1. Added Socket.IO
+2. Debug WebSocket not connecting 💢 
+3. Completed responsive chat app
+
+Group Meeting: 2X 2.5h (9:00pm to 11:30pm)
+Summary:
+1. Met with Advisor, discussion on milestone 1
+2. Separately reviewed the meeting and revised tasks ahead.
+3. Git merged textUI branch
