@@ -81,4 +81,11 @@ Group Meeting: 2X 2.5h (9:00pm to 11:30pm)
 Summary:
 1. Met with Advisor, discussion on milestone 1
 2. Separately reviewed the meeting and revised tasks ahead.
-3. Git merged textUI branch
+3. Git merged textUI branch with main
+
+## 10 June
+William: 4.5h (2:30pm to 4pm) (7pm to 10pm)
+Summary:
+1. Git merged chatbox function branch with main
+2. Deployed merged main to production
+3. Fixed production bugs (CORS 💢)
