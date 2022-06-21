@@ -1,5 +1,5 @@
 <img 
-src=https://user-images.githubusercontent.com/55905659/174256578-ca0c3b2e-0df5-4603-8102-3722e83cb398.png height=300px 
+src=https://user-images.githubusercontent.com/60569243/174790428-353a87a6-3844-4ff9-8f43-82dea1767697.png height=300px 
 alt="Image of NodeJS Black" />
 
 NodeJS is used to create an asynchronous server environment that is able to handle multiple requests server-side.  
