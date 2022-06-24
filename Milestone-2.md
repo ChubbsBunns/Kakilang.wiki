@@ -1,7 +1,7 @@
-Other Milestone 1 requirements
--[Milestone 2 Poster](https://github.com/404)
--[Milestone 2 Video](https://github.com/404)
--[Project Log](https://github.com/ChubbsBunns/Kakilang/wiki/Project-Log)
+Other Milestone 1 requirements  
+- [Milestone 2 Poster](https://github.com/ChubbsBunns/Kakilang/wiki/Milestone-2#milestone-2-poster)  
+- [Milestone 2 Video](https://github.com/ChubbsBunns/Kakilang/wiki/Milestone-2#milestone-2-video)  
+- [Project Log](https://github.com/ChubbsBunns/Kakilang/wiki/Project-Log)  
 
 # README
 
@@ -50,16 +50,22 @@ We have attempted to do some Unit Testing for the registration and login request
 We would be grateful if you can suggest some methods/templates to which web development can be easily tested.  
 
 ## Tech Stack
+
+### MERN Stack
 Our team continues to use the **MERN** stack to develop our Kakilang! web-app.  
-We find that the popularity of the **MERN** stack grants us greater access to many different tutorials (including Mission Controls) for many different features that we have and would like to implement. As students new to web development, we have since learned that other databases (like Firebase and PostgreSQL) are available and perhaps better suited for social sites. However, the greater documentation and modularity within the stack - with Mongoose and GraphQL - have made it easier for us to learn MongoDB and code with it. Overall, we are happy to have used the **MERN** stack and to have learned so much about web development from it.  
+We find that the popularity of the **MERN** stack grants us greater access to many different tutorials (including Mission Controls) for many different features that we have and would like to implement. Its popularity also meant that there were many add-on modules that can be installed for greater functionality. As students new to web development, we have since learned that other databases (like Firebase and PostgreSQL) are available and perhaps better suited for social sites. However, the greater documentation and modularity within the stack - with Mongoose and GraphQL - have made it easier for us to learn MongoDB and code with it. Overall, we are happy to have used the **MERN** stack and to have learned so much about web development from it.  
   
-Our front-end uses ReactJS to render dynamic webpages as detailed below.  
+### ReactJS
+Our front-end uses ReactJS to render dynamic web pages. We find ReactJS easy to use and its component-based system helpful in creating reusable code.  
+The picture below details how we used ReactJS components to create dynamic websites.
 ![Picture of ReactJS pages](@todo)  
   
-Our back-end uses NodeJS, ExpressJS, and some other modules installed within the NodeJS environment to create a highly functional server.  
+### NodeJS & ExpressJS
+Our back-end uses NodeJS, ExpressJS, and some other modules installed within the NodeJS environment to create a highly functional server. 
 Generally, NodeJS, ExpressJS, and the modules interact in this way (as of 17/06/2022):  
 <img src="https://user-images.githubusercontent.com/55905659/174273680-7b7ce02a-3828-4947-ac6e-8c20c68d7bf3.png" alt="Server Interactions">
   
+### MongoDB
 MongoDB is used as our database to store user information and other details. (See [MongoDB Schemas](https://github.com/ChubbsBunns/Kakilang/wiki/MongoDB-Schema) for more details)  
 
 ## Software Engineering Practices
