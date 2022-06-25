@@ -18,6 +18,10 @@ _Our aims remain largely the same as Milestone 1._
 We hope to be able to make a social platform that allows _NUS_ people within the same community to connect with one another more easily, allowing more people to know more people within their own community.
 
 _Our motivations and user stories remain the same as [Milestone 1](https://github.com/ChubbsBunns/Kakilang/wiki/Milestone-1)_  
+  
+### Milestone 1 feedback
+We received much feedback that the Events features was more core to the product than social media integrations and hence, pushed forward the implementation of Events.  
+It was also noted that there were better ways to manage the project and document it, through the Github Wiki and Github Issues/Projects and we have adopted these advice.
 
 ## Features Implemented
 
