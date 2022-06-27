@@ -99,11 +99,13 @@ While we have yet to fully overhaul some UI/UX features based on their feedback,
 ## Testing
 >_See our [Developer's Guide](https://github.com/ChubbsBunns/Kakilang/wiki/Developer-Guide) for more details_  
   
--Unit Testing: We used Git branches whenever we wish to add a new feature. In each of these branches we test them until they are deemed adequate for the main branch, before being merged with the main branch.
+- Unit Testing: We used Git branches whenever we wish to add a new feature. In each of these branches we test them until they are deemed adequate for the main branch, before being merged with the main branch.  
 
--Continuous Integration: By pushing our changes to the main branch frequently, we minimize merge conflicts and are able hence able to reduce integration problems
+- Continuous Integration: By pushing our changes to the main branch frequently, we minimize merge conflicts and are able hence able to reduce integration problems  
 
--Communication and Collaboration: We also utilized Github's "Projects" Kanban style list-management system to keep track of everyone's progress. 
+- Continuous Deployment: Stable builds and hotfixes are continuously pushed to Vercel for the front-end and Heroku for the back-end. These build are then tested manually on production to make sure that they work  
+
+- Communication and Collaboration: We also utilized Github's "Projects" Kanban-style list-management system to keep track of everyone's progress. 
 
 ---
 
@@ -131,9 +133,13 @@ MongoDB is used as our database to store user information and other details. (Se
 ## Software Engineering Practices
 > _For more details on how we manage our Project and our documentation in general, you can view the [Kakilang! Wiki](https://github.com/ChubbsBunns/Kakilang/wiki)._  
   
+The Project is managed through Github Projects, which is a kanban-style board that automatically incorporates issues as tasks.   
+These issues are used to create, assign, update, and complete tasks like documentation creation, bug fixes, and feature implementation. This is a great help to our project as we can easily assign and communicate our individual progress to each other while keeping in mind the Milestone 2 deadline through the Github Milestone feature.  
+Web features and bug fixes are developed in git branches and tested individually for functionality before being merged into our main branch. The production branch is managed through the use of a fork and updated by fetching upstream manually for stable main releases or quick production hotfixes. The Kakilang! Web-App is continuously deployed through [Vercel](https://vercel.com) for the front-end while the back-end is deployed through [Heroku](https://heroku.com).  
+  
 As year 1 students, we are new to Software Engineering (SWE) and its concepts, and find it difficult to understand what it means to practice Software Engineering perfectly. From the Mission Control on SWE, we believe that practicing good SWE is not only writing code deliberately and with great thought but also communicating these deliberate and thorough thoughts. Hence, we have written this Kakilang! Project Wiki to document our thoughts and communicate them as much as possible. We seek your advice on how better to improve our Software Engineering to become better coders/programmers in general.  
   
-The Project is managed through Github Projects, which is a kanban-style board that automatically incorporates issues as tasks. These issues are used to create, assign, update, and complete tasks like documentation creation, bug fixes, and feature implementation. This is a great help to our project as we can easily assign and communicate our individual progress to each other while keeping in mind the Milestone 2 deadline through the Github Milestone feature. Web features and bug fixes are developed in git branches and tested individually for functionality before being merged into our main branch. The production branch is managed through the use of a fork and updated by fetching upstream manually for stable main releases or quick production hotfixes. The Kakilang! Web-App is continuously deployed through [Vercel](https://vercel.com) for the front-end while the back-end is deployed through [Heroku](https://heroku.com).
+
  
 
 ## Milestone 2 Poster
