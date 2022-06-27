@@ -3,7 +3,7 @@ Other Milestone 1 requirements
 - [Milestone 2 Video](https://github.com/ChubbsBunns/Kakilang/wiki/Milestone-2#milestone-2-video)  
 - [Project Log](https://github.com/ChubbsBunns/Kakilang/wiki/Project-Log)  
 
-# README
+# **README**
 
 ## Project Recap
 
@@ -21,25 +21,34 @@ _Our motivations and user stories remain the same as [Milestone 1](https://githu
   
 ### Milestone 1 feedback
 We received much feedback that the Events features was more core to the product than social media integrations and hence, pushed forward the implementation of Events.  
-It was also noted that there were better ways to manage the project and document it, through the Github Wiki and Github Issues/Projects and we have adopted these advice.
+It was also noted that there were better ways to manage the project and document it, through the Github Wiki and Github Issues/Projects and we have adopted this advice.
 
-## Features Implemented
+## **Features Implemented**
+These are the current updates on what features we have implemented, a brief description of what we used, 
+and a brief discussion on what we might aim to improve.
 
-### Login/Registeration
+- **Login/Registration**  
+The login and registration page have been implemented. Logging in requires the user's email and password while registration requires the name of the user, some characteristics that they are willing to share, and a profile picture of their choice. Password are currently hashed through bcrpyt which, while old, is still secure and protects the user's password. We will be looking at better password protections like Argon2 if necessary. 
 
-### Kakilang! Chat-App
+- **Kakilang! Chat-App**  
+The chat app is fully functional. Users can message others users easily and near-instantly receive other users' messages without needing to refresh their page. Messages are correctly filtered and displayed (so you won't receive unrelated message details) and they are received and displayed through WebSockets (Socket.IO Reactjs equivalent).
 
-### User Discovery
+- **User Discovery**  
+All users are currently visible from the main page and can be filtered using the navigation sidebars. The users are shown with their names and their profile pictures. The users visible are directly taken from the MongoDB database and updated as new users register. In the future, we will allow better privacy control for users to decide if they would like to be visible to everyone, their own majors/house/floor/year, etc.
 
-### Profile & Event Pages
+- **Profile & Event Pages**  
+Profile pages have been minimally implemented that display the individual's profile picture, name, major, house, and floor. These are information that is directly taken from registration and from the MongoDB database. There is currently only One Event page implemented (the Chess impromptu Event) which displays an image banner, name, and some information. There are currently only minimally implemented through ReactJS and will be expanded upon in further iterations.
 
-## Features to Implement
+---
 
-### Rich text & Media Chat-App
+## **Features to be Implementent**
 
-### Customisable Profile & Event Pages
+- **Rich text & Media Chat-App**  
+The current Chat-App lacks media/file attachment support when sending messages.
 
-### Impromtu Events (Games/API/Links to social games)
+- **Customisable Profile & Event Pages**
+
+- **Impromptu Events (Games/API/Links to social games)**
 
 ### Proposed Timeline
 
