@@ -99,9 +99,11 @@ While we have yet to fully overhaul some UI/UX features based on their feedback,
 ## Testing
 >_See our [Developer's Guide](https://github.com/ChubbsBunns/Kakilang/wiki/Developer-Guide) for more details_  
   
-As we are new to web development, we struggled to understand and develop tests for web servers and web pages.  
-We have attempted to do some Unit Testing for the registration and login requests to the server.  
-We would be grateful if you can suggest some methods/templates to which web development can be easily tested.  
+1) Unit Testing: We used Git branches whenever we wish to add a new feature. In each of these branches we test them until they are deemed adequate for the main branch, before being merged with the main branch.
+
+2)  Continuous Integration: By pushing our changes to the main branch frequently, we minimize merge conflicts and are able hence able to reduce integration problems
+
+3) Communication and Collaboration: We also utilized Github's "Projects" Kanban style list-management system to keep track of everyone's progress. 
 
 ---
 
