@@ -140,11 +140,11 @@ As year 1 students, we are new to Software Engineering (SWE) and its concepts, a
 
 ---
  
-## Milestone 2 Poster
+# Milestone 2 Poster
 [![Kakilang Milestone 2 Poster](https://user-images.githubusercontent.com/55905659/175966882-99a03fcc-2fe0-41ed-9fb6-3ca0a35a4b9d.jpg)](https://drive.google.com/file/d/1p0ezLJ6J3F6uKYIX7EBHkNxtUzbvl8H-/view)  
 You can click the image for higher fidelity
 
 ---
 
-## Milestone 2 Video
+# Milestone 2 Video
 [![Image of the Milestone 2 Video](https://user-images.githubusercontent.com/55905659/176002528-617886a5-dbe6-4207-8a3a-941910768026.png)](https://drive.google.com/file/d/1ggiGTtopC2kmFIfB9OZi3tIwZt0gbl-V/view)
