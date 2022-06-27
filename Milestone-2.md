@@ -138,11 +138,13 @@ Web features and bug fixes are developed in git branches and tested individually
 As year 1 students, we are new to Software Engineering (SWE) and its concepts, and find it difficult to understand what it means to practice Software Engineering perfectly. From the Mission Control on SWE, we believe that practicing good SWE is not only writing code deliberately and with great thought but also communicating these deliberate and thorough thoughts. Hence, we have written this Kakilang! Project Wiki to document our thoughts and communicate them as much as possible. We seek your advice on how better to improve our Software Engineering to become better coders/programmers in general.  
   
 
+---
  
-
 ## Milestone 2 Poster
 [![Kakilang Milestone 2 Poster](https://user-images.githubusercontent.com/55905659/175966882-99a03fcc-2fe0-41ed-9fb6-3ca0a35a4b9d.jpg)](https://drive.google.com/file/d/1p0ezLJ6J3F6uKYIX7EBHkNxtUzbvl8H-/view)  
 You can click the image for higher fidelity
+
+---
 
 ## Milestone 2 Video
 [![Image of the Milestone 2 Video](https://user-images.githubusercontent.com/55905659/176002528-617886a5-dbe6-4207-8a3a-941910768026.png)](https://drive.google.com/file/d/1ggiGTtopC2kmFIfB9OZi3tIwZt0gbl-V/view)
