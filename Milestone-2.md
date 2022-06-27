@@ -23,6 +23,8 @@ _Our motivations and user stories remain the same as [Milestone 1](https://githu
 We received much feedback that the Events features was more core to the product than social media integrations and hence, pushed forward the implementation of Events.  
 It was also noted that there were better ways to manage the project and document it, through the Github Wiki and Github Issues/Projects and we have adopted this advice.
 
+---
+
 ## **Features Implemented**
 These are the current updates on what features we have implemented, a brief description of what we used, 
 and a brief discussion on what we might aim to improve.
@@ -72,16 +74,21 @@ We will break the days into 4 weeks for a more flexible schedule as our team is 
 - **Deadline: 25 July**
   - Both: Final touchups, completing any quick leftover work
 
+---
 
 ## UI/UX
 _See our [User Guide](https://github.com/ChubbsBunns/Kakilang/wiki/User-Guide) and test it out for yourself at [Kakilang!](/404)_
 > Brief explanations of our design choices
 > Self-evaluations & Friends testing on working prototype & interviewed on mockups
 
+---
+
 ## Testing
 As we are new to web development, we struggled to understand and develop tests for web servers and web pages.  
 We have attempted to do some Unit Testing for the registration and login requests to the server.  
 We would be grateful if you can suggest some methods/templates to which web development can be easily tested.  
+
+---
 
 ## Tech Stack
 
@@ -101,6 +108,8 @@ Generally, NodeJS, ExpressJS, and the modules interact in this way (as of 17/06/
   
 ### MongoDB
 MongoDB is used as our database to store user information and other details. (See [MongoDB Schemas](https://github.com/ChubbsBunns/Kakilang/wiki/MongoDB-Schema) for more details)  
+
+---
 
 ## Software Engineering Practices
 As year 1 students, we are new to Software Engineering (SWE) and its concepts, and find it difficult to understand what it means to practice Software Engineering perfectly. From the Mission Control on SWE, we believe that practicing good SWE is not only to writing code deliberately and with great thought but also communicating these deliberate and thorough thoughts. Hence, we have written this Kakilang! Project Wiki to document our thoughts and communicate them as much as possible. We seek your advice on how better to improve our Software Engineering to become better coders/programmers in general. For more details on how we manage our Project and our documentation in general, you can view the [Kakilang! Wiki](https://github.com/ChubbsBunns/Kakilang/wiki).
