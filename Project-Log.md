@@ -35,57 +35,80 @@ Total hours- Dylan: 44h, William: 33.1h
 
 ---
 
-## Week 4: 30/05 - 06/06
+## Week 4: 30/05 - 05/06
 
-Dylan: 11h, William: 12h
+Dylan: 11h, William: 15h  
 
-| 30 May & 31 May | 3 June | 4 June |
-|---|---|---|
-| Group Meeting: 2x 6h (9:30pm to 3:30am)<br>Summary:<br>  1. Finished Milestone 1 requirements<br>  2. Continued to discuss about current progress,<br>future progress and work assignments. | Dylan: 3h (9am to 12pm)<br>Summary:<br>  1. Learned how to incorporate different <br>components together into a single webpage. | William: 6h (1pm to 4pm) (6pm to 9pm)<br>Summary:<br>  1. Research on how a chat app <br>is created<br>  2. Learned a bit of Socket.IO <br>for react |
-|  |  | Dylan: 2h (9am to 11am)<br>Summary:<br>  1. Researched the styling for Message Box<br>(Conversation/texting) |
+| 30 May & 31 May | 3 June | 4 June | 5 June |
+|---|---|---|---|
+| Group Meeting: 2x 6h (9:30pm to 3:30am)<br>Summary:<br>  1. Finished Milestone 1 requirements<br>  2. Continued to discuss about current progress,<br>future progress and work assignments. | Dylan: 3h (9am to 12pm)<br>Summary:<br>  1. Learned how to incorporate different <br>components together into a single webpage. | William: 6h (1pm to 4pm) (6pm to 9pm)<br>Summary:<br>  1. Research on how a chat app <br>is created<br>  2. Learned a bit of Socket.IO <br>for react | William: 3h (9pm to 12am)  <br>Summary:<br>  1. Worked on a proto chatbox, struggling with<br>Socket.IO |
+|  |  | Dylan: 2h (9am to 11am)<br>Summary:<br>  1. Researched the styling for Message Box<br>(Conversation/texting) |  |
 
-Total hours- Dylan: 55h, William: 45.1h
+Total hours- Dylan: 55h, William: 48.1h  
 
 ---
-## 5 June 
-William: 3h (9pm to 12am)  
-Summary:
-  1. Worked on a proto chatbox, struggling with
-Socket.IO
 
+## Week 5: 06/06 - 12/06
 
-## 6 June 
-William: 3h (1:30pm to 4:30pm)
-Summary:
-  1. Completed proto Chatbox without Socket.IO
+Dylan: 8h, William: 19.5h  
 
-Group Meeting: 2x 4h (8:30pm to 12:30pm)  
+| 6 June | 8 June | 9 June | 10 June |
+|---|---|---|---|
+| William: 3h (1:30pm to 4:30pm)<br>Summary:<br>  1. Completed proto Chatbox without Socket.IO | Group Meeting: 2X 1.5h (6:00pm to 7:30pm)<br>Summary:<br>1. Discussed additional features, <br>looked through peer review <br>and decided how to improve our <br>software engineering documentation. | William: 4h (2pm to 6pm)<br>Summary:<br>1. Added Socket.IO<br>2. Debug WebSocket not connecting 💢 <br>3. Completed responsive chat app | ## 10 June<br>William: 4.5h (2:30pm to 4pm) (7pm to 10pm)<br>Summary:<br>1. Git merged chatbox function branch with main<br>2. Deployed merged main to production<br>3. Fixed production bugs (CORS 💢) |
+| Group Meeting: 2x 4h (8:30pm to 12:30am)  <br>Summary:  <br>  1. Finished Peer Review of 3 other teams<br>  2. Discussed current progress<br>and future work based on feedback from other teams. |  | Group Meeting: 2X 2.5h (9:00pm to 11:30pm)<br>Summary:<br>1. Met with Advisor, discussion on milestone 1<br>2. Separately reviewed the meeting <br>and revised tasks ahead.<br>3. Git merged textUI branch with main |  |
+
+Total hours- Dylan: 63h, William: 67.6h  
+
+---
+
+## Week 6: 13/06 - 19/06
+
+13 June  
+William 2h (4pm to 6pm)
 Summary:  
-  1. Finished Peer Review of 3 other teams
-  2. Discussed current progress and future work based on 
-feedback from other teams.
+1. Updated some elements for UserSchema
 
-## 8 June
-Group Meeting: 2X 1.5h (6:00pm to 7:30pm)
+14 June
+William 3h (4.30pm to 7.30pm)  
 Summary:
-1. Discussed additional features, looked through peer review and decided how to improve our software engineering documentation.
+1. Added inputs to registration page
+2. Attempted image uploads directly (failure)
+3. Attemped use of Multer (failure)
 
-## 9 June
-William: 4h (2pm to 6pm)
+17 June
+William 4h (4pm to 8pm)
 Summary:
-1. Added Socket.IO
-2. Debug WebSocket not connecting 💢 
-3. Completed responsive chat app
+1. Added Documentation for MongoDB Schema
+2. Added Documentation and diagram for Server
 
-Group Meeting: 2X 2.5h (9:00pm to 11:30pm)
-Summary:
-1. Met with Advisor, discussion on milestone 1
-2. Separately reviewed the meeting and revised tasks ahead.
-3. Git merged textUI branch with main
+---
 
-## 10 June
-William: 4.5h (2:30pm to 4pm) (7pm to 10pm)
+## Week 7: 20/06 - 26/06
+
+22 June
+William 7h (3pm to 11pm)
 Summary:
-1. Git merged chatbox function branch with main
-2. Deployed merged main to production
-3. Fixed production bugs (CORS 💢)
+1. Added Multer, Cloudinary for image uploading
+2. Completed Registeration page with image uploading
+3. Made profile images dynamic and taken from mongoDB
+4. Added logout button
+5. Created authenticated routes for security
+
+25 June
+William 4h (4pm to 8pm)
+Summary:
+1. Created Milestone 2 Skeleton
+2. Fixed Production bugs
+(missing secrets and packages)
+
+---
+
+## 27 June
+Group Meeting: 2x 8h (4:30pm to 12:30pm)
+Summary:  
+  1. Fixed some bugs in production
+  2. Prepared deliverables for Milestone 2
+  3. Received UI/UX feedback from potential users
+  4. Discussed future plans, and potential UI/UX changes
+
+
