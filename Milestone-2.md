@@ -117,8 +117,6 @@ We find that the popularity of the **MERN** stack grants us greater access to ma
   
 ### ReactJS
 Our front-end uses ReactJS to render dynamic web pages. We find ReactJS easy to use and its component-based system helpful in creating reusable code.  
-The picture below details how we used ReactJS components to create dynamic websites.
-![Picture of ReactJS pages](@todo)  
   
 ### NodeJS & ExpressJS
 Our back-end uses NodeJS, ExpressJS, and some other modules installed within the NodeJS environment to create a highly functional server. 
