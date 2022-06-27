@@ -45,13 +45,13 @@ Profile pages have been minimally implemented that display the individual's prof
 
 ## **Features to be Implementent**
 
-- **Customisable Profile & Event Pages**
+- **Customisable Profile & Event Pages**  
 The current Profile&Event Pages lack customization and change from the original registration (events pages have not been made creatable yet). Users that are event organizers want to be able to make events to invite housemates, floormates, or people from our school to join them in activities. Allowing customization for their events will also make it more appealing for people to join. Making better profile pages will allow users to have better control over their privacy (what they want to display) and allow them to feel more personal to their page. The implementation of these features will also allow our sidebar to be fully functional.
 
 - **Rich text & Media Chat-App**  
 The current Chat-App lacks media/file attachment support and message formatting support when sending messages. All users would like to be able to send images and format their text to better communicate and socialize with one another. 
 
-- **Impromptu Events (Games/API/Links to social games)**
+- **Impromptu Events (Games/API/Links to social games)**  
 In the scenario that there are not many users that want to organize events, it is proposed that there can be website-organized events instead. The impromptu events can be in the form of making lobbies for web-based social games like [Gartic Phone](https://garticphone.com/), [Blitz Chess tournaments](https://lichess.org/tournament), and others alike to create a more social environment. The implementation of these events seem very complicated to our team that is new to web development, however, so we appreciate feedback on its possibility and implementation.
 
 ### Proposed Timeline
