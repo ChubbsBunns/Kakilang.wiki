@@ -27,13 +27,13 @@ It was also noted that there were better ways to manage the project and document
 
 ## **Features Implemented**
 These are the current updates on what features we have implemented, a brief description of what we used, 
-and a brief discussion on what we might aim to improve.
+and some aspects that we might want to improve if we have the time.
 
 - **Login/Registration**  
-The login and registration page have been implemented. Logging in requires the user's email and password while registration requires the name of the user, some characteristics that they are willing to share, and a profile picture of their choice. Password are currently hashed through bcrpyt which, while old, is still secure and protects the user's password. We will be looking at better password protections like Argon2 if necessary. 
+The login and registration page have been implemented. Logging in requires the user's email and password while registration requires the name of the user, some characteristics that they are willing to share, and a profile picture of their choice. Passwords are currently hashed through bcrpyt which, while older, is still secure and protects the user's password. We will be looking at better password protections like Argon2 if necessary. The user can also automatically log in if they have yet to properly log out through the usage of Json Web Tokens that are secure and do not expose user passwords. 
 
 - **Kakilang! Chat-App**  
-The chat app is fully functional. Users can message others users easily and near-instantly receive other users' messages without needing to refresh their page. Messages are correctly filtered and displayed (so you won't receive unrelated message details) and they are received and displayed through WebSockets (Socket.IO Reactjs equivalent).
+The chat app is fully functional. Users can message others users easily and near-instantly receive other users' messages without needing to refresh their page. Messages are retrieved from MongoDB securely using JsonWebTokens(JWT) and will only retrieve the JWT owner's messages. These messages are then filtered based on which person the user is communicating with to display the correct messages. New messages are automatically received without refreshing by the use of Socket.IO (WebSockets ReactJS equivalent) 
 
 - **User Discovery**  
 All users are currently visible from the main page and can be filtered using the navigation sidebars. The users are shown with their names and their profile pictures. The users visible are directly taken from the MongoDB database and updated as new users register. In the future, we will allow better privacy control for users to decide if they would like to be visible to everyone, their own majors/house/floor/year, etc.
@@ -46,7 +46,7 @@ Profile pages have been minimally implemented that display the individual's prof
 ## **Features to be Implementent**
 
 - **Customisable Profile & Event Pages**
-The current Profile&Event Pages lack customization and change from the original registration (events pages have not been made creatable yet). Users that are event organizers want to be able to make events to invite housemates, floormates, or people from our school to join them in activities. Allowing customization for their events will also make it more appealing for people to join. Making better profile pages will allow users to have better control over their privacy (what they want to display) and allow them to feel more personal to their page.
+The current Profile&Event Pages lack customization and change from the original registration (events pages have not been made creatable yet). Users that are event organizers want to be able to make events to invite housemates, floormates, or people from our school to join them in activities. Allowing customization for their events will also make it more appealing for people to join. Making better profile pages will allow users to have better control over their privacy (what they want to display) and allow them to feel more personal to their page. The implementation of these features will also allow our sidebar to be fully functional.
 
 - **Rich text & Media Chat-App**  
 The current Chat-App lacks media/file attachment support and message formatting support when sending messages. All users would like to be able to send images and format their text to better communicate and socialize with one another. 
@@ -77,13 +77,28 @@ We will break the days into 4 weeks for a more flexible schedule as our team is 
 ---
 
 ## UI/UX
-_See our [User Guide](https://github.com/ChubbsBunns/Kakilang/wiki/User-Guide) and test it out for yourself at [Kakilang!](/404)_
-> Brief explanations of our design choices
-> Self-evaluations & Friends testing on working prototype & interviewed on mockups
+> _See our [User Guide](https://github.com/ChubbsBunns/Kakilang/wiki/User-Guide) and test it out for yourself at 
+[Kakilang!](https://kakilang.vercel.app/)_  
+   
+This is the expected user experience with our web app.  
+![Flowchart](https://user-images.githubusercontent.com/55905659/175987642-25ba8666-f15f-40d3-8219-05b0c53eb784.jpg)
+  
+We have opted for a simple Login and Registration design. For the homepage, we have opted for a left-to-right funnel design where the Sidebar is meant to filter the selection list which is meant to be selected to be seen in the action box. You can see the left-to-right design in the Flowchart above. We have chosen the color palette as we feel that the warm colors may make the user feel more invited and personal like a fireside chat. We do note that our Advisor feels that the warmer palette may make an individual feel hungry (warm fluorescent lighting is often used in restaurants for this purpose). However, as of now, we feel that keeping the feeling of a fireside chat is more important (and users may Jio others to eat together if they feel hungry).      
+
+  
+We have also asked some of our friends for [feedback](https://docs.google.com/document/d/1x0zmo2QKOk5KcIOLEi-oTFDYyWuU6ilD2SmB-rFvPwg/edit?usp=sharing) on using our web app. Here is an extract:  
+
+> Chat App is intuitive and sending messages is responsive   
+> Sidebar is not acting as a navigation bar, but rather as a filter for the less important list [which is unintuitive]  
+> ~XY
+
+While we have yet to fully overhaul some UI/UX features based on their feedback, we are pleased and happy that they like some of our designs and share some of our intuition. We will take their feedback into consideration for milestone 3 and will then ask for their feedback again.
 
 ---
 
 ## Testing
+>_See our [Developer's Guide](https://github.com/ChubbsBunns/Kakilang/wiki/Developer-Guide) for more details_  
+  
 As we are new to web development, we struggled to understand and develop tests for web servers and web pages.  
 We have attempted to do some Unit Testing for the registration and login requests to the server.  
 We would be grateful if you can suggest some methods/templates to which web development can be easily tested.  
@@ -94,7 +109,7 @@ We would be grateful if you can suggest some methods/templates to which web deve
 
 ### MERN Stack
 Our team continues to use the **MERN** stack to develop our Kakilang! web-app.  
-We find that the popularity of the **MERN** stack grants us greater access to many different tutorials (including Mission Controls) for many different features that we have and would like to implement. Its popularity also meant that there were many add-on modules that can be installed for greater functionality. As students new to web development, we have since learned that other databases (like Firebase and PostgreSQL) are available and perhaps better suited for social sites. However, the greater documentation and modularity within the stack - with Mongoose and GraphQL - have made it easier for us to learn MongoDB and code with it. Overall, we are happy to have used the **MERN** stack and to have learned so much about web development from it.  
+We find that the popularity of the **MERN** stack grants us greater access to many different tutorials (including Mission Controls) for many different features that we have and would like to implement. Its popularity also meant that there were many add-on modules that can be installed for greater functionality. As students new to web development, we have since learned that other databases (like Firebase and PostgreSQL) are available and perhaps better suited for social sites. However, the greater documentation and modularity within the stack - with Mongoose and GraphQL - have made it easier for us to learn MongoDB and code with it. Overall, we are glad to have used the **MERN** stack and to have learned so much about web development from it. Although to be honest, if given the chance to start over the project again, we might choose Firebase over MongoDB as it has many of the functions that we require already integrated into the database. It is likely that authentication through Firebase AUTH would be much easier than through Server-side bcrypt, JsonWebTokens, and MongoDB storage. It is also likely that messaging through Firebase Cloud Messaging would be much easier than through Server-Client Websockets, Server-side Message filtering and authentication, and MongoDB storage.
   
 ### ReactJS
 Our front-end uses ReactJS to render dynamic web pages. We find ReactJS easy to use and its component-based system helpful in creating reusable code.  
@@ -112,7 +127,12 @@ MongoDB is used as our database to store user information and other details. (Se
 ---
 
 ## Software Engineering Practices
-As year 1 students, we are new to Software Engineering (SWE) and its concepts, and find it difficult to understand what it means to practice Software Engineering perfectly. From the Mission Control on SWE, we believe that practicing good SWE is not only to writing code deliberately and with great thought but also communicating these deliberate and thorough thoughts. Hence, we have written this Kakilang! Project Wiki to document our thoughts and communicate them as much as possible. We seek your advice on how better to improve our Software Engineering to become better coders/programmers in general. For more details on how we manage our Project and our documentation in general, you can view the [Kakilang! Wiki](https://github.com/ChubbsBunns/Kakilang/wiki).
+> _For more details on how we manage our Project and our documentation in general, you can view the [Kakilang! Wiki](https://github.com/ChubbsBunns/Kakilang/wiki)._  
+  
+As year 1 students, we are new to Software Engineering (SWE) and its concepts, and find it difficult to understand what it means to practice Software Engineering perfectly. From the Mission Control on SWE, we believe that practicing good SWE is not only writing code deliberately and with great thought but also communicating these deliberate and thorough thoughts. Hence, we have written this Kakilang! Project Wiki to document our thoughts and communicate them as much as possible. We seek your advice on how better to improve our Software Engineering to become better coders/programmers in general.  
+  
+The Project is managed through Github Projects, which is a kanban-style board that automatically incorporates issues as tasks. These issues are used to create, assign, update, and complete tasks like documentation creation, bug fixes, and feature implementation. This is a great help to our project as we can easily assign and communicate our individual progress to each other while keeping in mind the Milestone 2 deadline through the Github Milestone feature. Web features and bug fixes are developed in git branches and tested individually for functionality before being merged into our main branch. The production branch is managed through the use of a fork and updated by fetching upstream manually for stable main releases or quick production hotfixes. The Kakilang! Web-App is continuously deployed through [Vercel](https://vercel.com) for the front-end while the back-end is deployed through [Heroku](https://heroku.com).
+ 
 
 ## Milestone 2 Poster
 [![Kakilang Milestone 2 Poster](https://user-images.githubusercontent.com/55905659/175966882-99a03fcc-2fe0-41ed-9fb6-3ca0a35a4b9d.jpg)](https://drive.google.com/file/d/1p0ezLJ6J3F6uKYIX7EBHkNxtUzbvl8H-/view)  
