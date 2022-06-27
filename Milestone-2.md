@@ -139,4 +139,4 @@ The Project is managed through Github Projects, which is a kanban-style board th
 You can click the image for higher fidelity
 
 ## Milestone 2 Video
-[![Image of the Milestone 2 Video](https://user-images.githubusercontent.com/55905659/172667025-4db653d5-aafe-424b-ac58-51d564124991.png)](/404)
+[![Image of the Milestone 2 Video](https://user-images.githubusercontent.com/55905659/176002528-617886a5-dbe6-4207-8a3a-941910768026.png)](https://drive.google.com/file/d/1ggiGTtopC2kmFIfB9OZi3tIwZt0gbl-V/view)
