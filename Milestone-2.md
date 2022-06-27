@@ -115,7 +115,8 @@ MongoDB is used as our database to store user information and other details. (Se
 As year 1 students, we are new to Software Engineering (SWE) and its concepts, and find it difficult to understand what it means to practice Software Engineering perfectly. From the Mission Control on SWE, we believe that practicing good SWE is not only to writing code deliberately and with great thought but also communicating these deliberate and thorough thoughts. Hence, we have written this Kakilang! Project Wiki to document our thoughts and communicate them as much as possible. We seek your advice on how better to improve our Software Engineering to become better coders/programmers in general. For more details on how we manage our Project and our documentation in general, you can view the [Kakilang! Wiki](https://github.com/ChubbsBunns/Kakilang/wiki).
 
 ## Milestone 2 Poster
-![Image of Milestone 2 Poster](/404)  
+[![Kakilang Milestone 2 Poster](https://user-images.githubusercontent.com/55905659/175966882-99a03fcc-2fe0-41ed-9fb6-3ca0a35a4b9d.jpg)](https://drive.google.com/drive/u/0/folders/1NmJmeEq874ZG8aZKw82r976Uy9N9xjEd)  
+You can click the image for higher fidelity
 
 ## Milestone 2 Video
-[![Image of the Milestone 2 Video](/404)](/404)
+[![Image of the Milestone 2 Video](https://user-images.githubusercontent.com/55905659/172667025-4db653d5-aafe-424b-ac58-51d564124991.png)](/404)
