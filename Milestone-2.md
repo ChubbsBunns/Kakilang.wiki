@@ -120,20 +120,24 @@ Our team continues to use the **MERN** stack to develop our Kakilang! web-app.
 We find that the popularity of the **MERN** stack grants us greater access to many different tutorials (including Mission Controls) for many different features that we have and would like to implement. Its popularity also meant that there were many add-on modules that can be installed for greater functionality. As students new to web development, we have since learned that other databases (like Firebase and PostgreSQL) are available and perhaps better suited for social sites. However, the greater documentation and modularity within the stack - with Mongoose and GraphQL - have made it easier for us to learn MongoDB and code with it. Overall, we are glad to have used the **MERN** stack and to have learned so much about web development from it. Although to be honest, if given the chance to start over the project again, we might choose Firebase over MongoDB as it has many of the functions that we require already integrated into the database. It is likely that authentication through Firebase AUTH would be much easier than through Server-side bcrypt, JsonWebTokens, and MongoDB storage. It is also likely that messaging through Firebase Cloud Messaging would be much easier than through Server-Client Websockets, Server-side Message filtering and authentication, and MongoDB storage.
   
 ### ReactJS
-Our front-end uses ReactJS to render dynamic web pages. We find ReactJS easy to use and its component-based system helpful in creating reusable code.  
+Our front-end uses ReactJS to render dynamic web pages. We find ReactJS easy to use and its component-based system helpful in creating reusable code. You can view our expected app flow [here](https://github.com/ChubbsBunns/Kakilang/wiki/Milestone-2#uiux) as we have already explained and shown it above. 
   
 ### NodeJS & ExpressJS
+>_See our [Server Documentation](https://github.com/ChubbsBunns/Kakilang/wiki/Server-Documentation) for more details_  
+  
 Our back-end uses NodeJS, ExpressJS, and some other modules installed within the NodeJS environment to create a highly functional server. 
 Generally, NodeJS, ExpressJS, and the modules interact in this way (as of 17/06/2022):  
 <img src="https://user-images.githubusercontent.com/55905659/174273680-7b7ce02a-3828-4947-ac6e-8c20c68d7bf3.png" alt="Server Interactions">
   
 ### MongoDB
-MongoDB is used as our database to store user information and other details. (See [MongoDB Schemas](https://github.com/ChubbsBunns/Kakilang/wiki/MongoDB-Schema) for more details)  
+>_See our [MongoDB Schemas](https://github.com/ChubbsBunns/Kakilang/wiki/MongoDB-Schema) for more details_  
+  
+MongoDB is used as our database to store user information and other details. As a NoSQL database and as part of the popular MERN stack, it is easy to work with and connect to.    
 
 ---
 
 ## Software Engineering Practices
-> _For more details on how we manage our Project and our documentation in general, you can view the [Kakilang! Wiki](https://github.com/ChubbsBunns/Kakilang/wiki)._  
+> _For more details on how we manage our Project and our documentation in general, you can view the [Kakilang! Wiki](https://github.com/ChubbsBunns/Kakilang/wiki)_  
   
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://user-images.githubusercontent.com/55905659/176095635-00406a32-777d-445f-99ae-4bbaf390732d.png">
@@ -144,7 +148,9 @@ MongoDB is used as our database to store user information and other details. (Se
 The Project is managed through Github Projects, which is a kanban-style board that automatically incorporates issues as tasks.   
 These issues are used to create, assign, update, and complete tasks like documentation creation, bug fixes, and feature implementation. This is a great help to our project as we can easily assign and communicate our individual progress to each other while keeping in mind the Milestone 2 deadline through the Github Milestone feature.  
 - **Git branching & merging**  
-Web features and bug fixes are developed in git branches and tested individually for functionality before being merged into our main branch. This allows us to develop different features at once while minimally affecting each other. Using branches also allows us to more easily revert, undo or redo our functions accordingly as the operations within the branch do not affect the main branch. This also helps with keeping the project modular, in such a way that adding new features should not severely affect the operation of existing features.    
+Web features and bug fixes are developed in git branches and tested individually for functionality before being merged into our main branch. This allows us to develop different features at once while minimally affecting each other. Using branches also allows us to more easily revert, undo or redo our functions accordingly as the operations within the branch do not affect the main branch. This also helps with keeping the project modular, in such a way that adding new features should not severely affect the operation of existing features.   
+- **Github Wiki**  
+The Github wiki is an excellent tool that allows us to not only document our designs but also to document the thinking behind our designs. While other methods of documentation are available (ReactJS Storybook, Github.io pages, repo JSDocs and etc.), the ease of both using and accessing the GitHub wiki made it our preferred choice. Viewing the wiki to refresh and reflect on our current design choices has made it easier for us to remember, understand and improve on our own codes and designs.
   
 <img alt="Vercel logo" src="https://user-images.githubusercontent.com/55905659/176104220-62da7b6d-11f2-4ef5-b015-3ee2ba69752b.png" height="40px" />
 <img alt="Heroku logo" src="https://user-images.githubusercontent.com/55905659/176103537-0b96f72d-210b-424c-a81e-d84607b7e95d.png" height="40px" />
