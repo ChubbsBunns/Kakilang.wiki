@@ -140,6 +140,10 @@ Summary:
 ---
 
 ## 27 June
+| 27 June                                                                                                                                                                                                                                         |
+|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Group Meeting: 2x8h (4:30pm to 12:30pm)<br>Summary:<br>1. Fixed some bugs in production<br>2. Prepared deliverables for Milestone 2<br>3. Received UI/UX feedback from potential users<br>4. Discussed future plans and potential UI/UX changes |
+
 Group Meeting: 2x 8h (4:30pm to 12:30pm)
 Summary:  
   1. Fixed some bugs in production
