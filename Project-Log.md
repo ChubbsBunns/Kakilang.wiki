@@ -63,6 +63,12 @@ Total hours- Dylan: 63h, William: 67.6h
 
 ## Week 6: 13/06 - 19/06
 
+11 June
+Dylan: 4h (9:00am to 12:00pm) (1:00pm to 4:00pm)
+Summary:
+1. Resized and tried fixing overflow issues from the banner
+2. Started on the first draft of people's profile page
+
 13 June  
 William 2h (4pm to 6pm)
 Summary:  
@@ -75,6 +81,12 @@ Summary:
 2. Attempted image uploads directly (failure)
 3. Attemped use of Multer (failure)
 
+Dylan: 6h (9:00am to 12:00pm) (1:00pm to 4:00pm)
+Summary:
+1. Created the first draft of people's profile page
+2. Worked on the sidebar to include filters and impromptus
+3. Added filter for list of people component
+
 17 June
 William 4h (4pm to 8pm)
 Summary:
@@ -84,6 +96,10 @@ Summary:
 ---
 
 ## Week 7: 20/06 - 26/06
+20 June
+Dylan: 7h (9:00am to 1:00pm) (1:30pm to 4:30pm)
+Summary:
+1. Removed banner component as it was deemed useless, tried to find bugs related to UI and resize the chat and list component for better viewing.
 
 22 June
 William 7h (3pm to 11pm)
@@ -93,6 +109,17 @@ Summary:
 3. Made profile images dynamic and taken from mongoDB
 4. Added logout button
 5. Created authenticated routes for security
+
+Dylan: 5h (10:00am to 12:00pm)(2:00pm to 5:00pm)
+Summary:
+1. Styled the list of people a bit more
+2. Redid the profile page component, completely redesigning it
+3. Continued fixing UI bugs (i.e. optimizing for different screen sizes)
+
+24 June
+Dylan: 4h (9:00am to 12:00pm)(1:00pm to 3:00pm)
+Summary:
+1. Created a draft events and impromptu page
 
 25 June
 William 4h (4pm to 8pm)
