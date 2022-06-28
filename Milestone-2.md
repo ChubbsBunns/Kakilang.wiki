@@ -1,7 +1,10 @@
-Other Milestone 1 requirements  
+Other Milestone 2 requirements  
 - [Milestone 2 Poster](https://github.com/ChubbsBunns/Kakilang/wiki/Milestone-2#milestone-2-poster)  
 - [Milestone 2 Video](https://github.com/ChubbsBunns/Kakilang/wiki/Milestone-2#milestone-2-video)  
 - [Project Log](https://github.com/ChubbsBunns/Kakilang/wiki/Project-Log)  
+  
+[[https://user-images.githubusercontent.com/55905659/172584277-7c8dca42-ca22-479c-bf0e-7a3b09e27dad.png| width=500px]]   
+Kakilang! Deployment and Technical Proof: [https://kakilang.vercel.app/](https://kakilang.vercel.app/)
 
 # **README**
 
@@ -14,13 +17,14 @@ Ropasalis
 Project Gemini
 
 ### Aim
-_Our aims remain largely the same as Milestone 1._   
+>_Our aims remain largely the same as [Milestone 1](https://github.com/ChubbsBunns/Kakilang/wiki/Milestone-1)._   
+>_Our motivations and user stories remain the same as [Milestone 1](https://github.com/ChubbsBunns/Kakilang/wiki/Milestone-1)_    
+  
 We hope to be able to make a social platform that allows _NUS_ people within the same community to connect with one another more easily, allowing more people to know more people within their own community.
-
-_Our motivations and user stories remain the same as [Milestone 1](https://github.com/ChubbsBunns/Kakilang/wiki/Milestone-1)_  
+  
   
 ### Milestone 1 feedback
-We received much feedback that the Events features was more core to the product than social media integrations and hence, pushed forward the implementation of Events.  
+We received much feedback that the Events features were more core to the product than social media integrations and hence, pushed forward the implementation of Events.  
 It was also noted that there were better ways to manage the project and document it, through the Github Wiki and Github Issues/Projects and we have adopted this advice.
 
 ---
@@ -131,9 +135,22 @@ MongoDB is used as our database to store user information and other details. (Se
 ## Software Engineering Practices
 > _For more details on how we manage our Project and our documentation in general, you can view the [Kakilang! Wiki](https://github.com/ChubbsBunns/Kakilang/wiki)._  
   
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://user-images.githubusercontent.com/55905659/176095635-00406a32-777d-445f-99ae-4bbaf390732d.png">
+  <img alt="Github Logo. Lightmode: 'Dark' Dark: 'White" src="https://user-images.githubusercontent.com/55905659/176095610-c95fe44d-b374-417b-9b00-49bc5007e8a5.png" height="40px" />
+</picture>  
+  
+- **Github Issues & Projects**  
 The Project is managed through Github Projects, which is a kanban-style board that automatically incorporates issues as tasks.   
 These issues are used to create, assign, update, and complete tasks like documentation creation, bug fixes, and feature implementation. This is a great help to our project as we can easily assign and communicate our individual progress to each other while keeping in mind the Milestone 2 deadline through the Github Milestone feature.  
-Web features and bug fixes are developed in git branches and tested individually for functionality before being merged into our main branch. The production branch is managed through the use of a fork and updated by fetching upstream manually for stable main releases or quick production hotfixes. The Kakilang! Web-App is continuously deployed through [Vercel](https://vercel.com) for the front-end while the back-end is deployed through [Heroku](https://heroku.com).  
+- **Git branching & merging**  
+Web features and bug fixes are developed in git branches and tested individually for functionality before being merged into our main branch. This allows us to develop different features at once while minimally affecting each other. Using branches also allows us to more easily revert, undo or redo our functions accordingly as the operations within the branch do not affect the main branch. This also helps with keeping the project modular, in such a way that adding new features should not severely affect the operation of existing features.    
+  
+<img alt="Vercel logo" src="https://user-images.githubusercontent.com/55905659/176104220-62da7b6d-11f2-4ef5-b015-3ee2ba69752b.png" height="40px" />
+<img alt="Heroku logo" src="https://user-images.githubusercontent.com/55905659/176103537-0b96f72d-210b-424c-a81e-d84607b7e95d.png" height="40px" />
+
+- **Deployment**  
+The Kakilang! Web-App is continuously deployed through [Vercel](https://vercel.com) for the front-end while the back-end is deployed through [Heroku](https://heroku.com). You can visit the website at [Kakilang!](https://kakilang.vercel.app). The production branch is managed through the use of a fork and updated by fetching upstream manually for stable main releases or quick production hotfixes. This allows the independent development of our features while the website continues to work.   
   
 As year 1 students, we are new to Software Engineering (SWE) and its concepts, and find it difficult to understand what it means to practice Software Engineering perfectly. From the Mission Control on SWE, we believe that practicing good SWE is not only writing code deliberately and with great thought but also communicating these deliberate and thorough thoughts. Hence, we have written this Kakilang! Project Wiki to document our thoughts and communicate them as much as possible. We seek your advice on how better to improve our Software Engineering to become better coders/programmers in general.  
   
