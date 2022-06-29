@@ -69,37 +69,7 @@ Dylan: 10h, William: 8h
 |---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------|
 | Dylan: 4h (9:00am to 12:00pm) (1:00pm to 4:00pm)<br>Summary:<br>1. Resized and tried fixing overflow issues from the banner<br>2. Started on the first draft of people's profile page | William 2h (4pm to 6pm)<br>Summary:<br>1. Updated some elements for UserSchema | William 2h (4pm to 6pm)<br>Summary:<br>1. Added inputs to registration page<br>2. Attempted image uploads directly (failure)<br>3. Attempted use of Multer (failure)<br><br>Dylan 6h (9:00am to 12:00pm )<br>1. Created the first draft of people's profile page<br>2. Worked on the sidebar to include filters and impromptus<br>3. Added filter UI for list of people component | William 4h (4pm to 8pm)<br>Summary:<br>1. Added Documentation for MongoDB Schema<br>2. Added Documentation for diagram for Server |
 
-Total hours- Dylan: 73h, William: 75.6h 
-
-11 June
-Dylan: 4h (9:00am to 12:00pm) (1:00pm to 4:00pm)
-Summary:
-1. Resized and tried fixing overflow issues from the banner
-2. Started on the first draft of people's profile page
-
-13 June  
-William 2h (4pm to 6pm)
-Summary:  
-1. Updated some elements for UserSchema
-
-14 June
-William 3h (4.30pm to 7.30pm)  
-Summary:
-1. Added inputs to registration page
-2. Attempted image uploads directly (failure)
-3. Attemped use of Multer (failure)
-
-Dylan: 6h (9:00am to 12:00pm) (1:00pm to 4:00pm)
-Summary:
-1. Created the first draft of people's profile page
-2. Worked on the sidebar to include filters and impromptus
-3. Added filter for list of people component
-
-17 June
-William 4h (4pm to 8pm)
-Summary:
-1. Added Documentation for MongoDB Schema
-2. Added Documentation and diagram for Server
+Total hours- Dylan: 73h, William: 75.6h  
 
 ---
 
@@ -113,41 +83,9 @@ Dylan: 16h, William: 11h
 
 Total hours- Dylan: 89h, William: 86.6h 
 
-20 June
-Dylan: 7h (9:00am to 1:00pm) (1:30pm to 4:30pm)
-Summary:
-1. Removed banner component as it was deemed useless, tried to find bugs related to UI and resize the chat and list component for better viewing.
-
-22 June
-William 7h (3pm to 11pm)
-Summary:
-1. Added Multer, Cloudinary for image uploading
-2. Completed Registeration page with image uploading
-3. Made profile images dynamic and taken from mongoDB
-4. Added logout button
-5. Created authenticated routes for security
-
-Dylan: 5h (10:00am to 12:00pm)(2:00pm to 5:00pm)
-Summary:
-1. Styled the list of people a bit more
-2. Redid the profile page component, completely redesigning it
-3. Continued fixing UI bugs (i.e. optimizing for different screen sizes)
-
-24 June
-Dylan: 4h (9:00am to 12:00pm)(1:00pm to 3:00pm)
-Summary:
-1. Created a draft events and impromptu page
-
-25 June
-William 4h (4pm to 8pm)
-Summary:
-1. Created Milestone 2 Skeleton
-2. Fixed Production bugs
-(missing secrets and packages)
-
 ---
 
-## 27 June
+## Week 8: 27/06 - 03/07
 
 Dylan: 8h, William: 8h  
 
@@ -156,12 +94,4 @@ Dylan: 8h, William: 8h
 | Group Meeting: 2x8h (4:30pm to 12:30pm)<br>Summary:<br>1. Fixed some bugs in production<br>2. Prepared deliverables for Milestone 2<br>3. Received UI/UX feedback from potential users<br>4. Discussed future plans and potential UI/UX changes |
 
 Total hours- Dylan: 97h, William: 94.6h 
-
-Group Meeting: 2x 8h (4:30pm to 12:30pm)
-Summary:  
-  1. Fixed some bugs in production
-  2. Prepared deliverables for Milestone 2
-  3. Received UI/UX feedback from potential users
-  4. Discussed future plans, and potential UI/UX changes
-
 
