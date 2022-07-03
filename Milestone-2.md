@@ -4,7 +4,13 @@ Other Milestone 2 requirements
 - [Project Log](https://github.com/ChubbsBunns/Kakilang/wiki/Project-Log)  
   
 [[https://user-images.githubusercontent.com/55905659/172584277-7c8dca42-ca22-479c-bf0e-7a3b09e27dad.png| width=500px]]   
-Kakilang! Deployment and Technical Proof: [https://kakilang.vercel.app/](https://kakilang.vercel.app/)
+  
+**Kakilang! Deployment and Technical Proof:** 
+- [https://kakilang.vercel.app/](https://kakilang.vercel.app/)
+- Test Accounts (will be deleted and revoked after 4 July):  
+email & pass: `testingMan@email.com`  
+email & pass: `newPerson@email.com`  
+- Please use a one time (throwaway) password if you want to register your own account  
 
 # **README**
 
