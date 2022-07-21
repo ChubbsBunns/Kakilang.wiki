@@ -17,22 +17,137 @@ Currently, our project uses these modules to supplement NodeJS server functions:
 - Multer (Image Storing for MongoDB)
 - Socket.IO (Web Socket Implementation)
 
-The following routes exists:
-- /getUser (GET request to get basic user info)
-- /login (POST request to login user)
-- /message
-    - /get (GET request to get messages)
-    - /send (POST request to send message)
-- /register
-    - /add (POST request to register User)
-
 Generally, the server and the modules interact in this way (as of 17/06/2022):
 ![Server Interactions](https://user-images.githubusercontent.com/55905659/174273680-7b7ce02a-3828-4947-ac6e-8c20c68d7bf3.png)
 
-Specific methods of each route can be found in the in-line documentation for each route.js file
+# Server API
 
+---
 
+## Users
+  
+### Create a user account  
+`POST /users` 
 
+<details>
+  <summary>Parameters in Request Body</summary>
+  
+  |  param   | Description |
+  | -------  | ----------- |
+  |  ```email```   | The new account's email  ```required``` |
+  | ```password``` | The new account's password ```required``` |
+  |   ```name```   | The new account's name ```required``` |
+  |  ```myImage``` | The new account's profile image |
+  |  ```major```   | The new account's major |
+  |  ```house```   | The new account's house |
+  |  ```floor```   | The new account's floor |
+  |  ```cca``` | The new account's cca |
+</details>
 
+<details>
+<summary>Response</summary>
 
+```
+201 Created  
+message: "Success"
+isSuccessful: true
+```
+</details>
+  
 
+### Get all public users
+`GET /users`
+
+<details>
+  <summary>Authorization</summary>
+  
+  |  param   | Description |
+  | -------  | ----------- |
+  |  ```x-access-token```   | A registered user's valid Json Web Token |
+</details>
+
+<details>
+<summary>Response</summary>
+
+```
+200 OK
+{
+  users: [ infoUser1, infoUser2, ... ]
+}
+```
+</details>
+  
+### Get specific user
+`GET /users/:id`
+
+<details>
+  <summary>Authorization</summary>
+  
+  |  param   | Description |
+  | -------  | ----------- |
+  |  ```x-access-token```   | A registered user's valid Json Web Token |
+</details>
+<details>
+  <summary>Path Parameters</summary>
+  
+  |  param   | Description |
+  | -------  | ----------- |
+  |  ```id```   | The specific user's ID |
+</details>
+
+<details>
+<summary>Response</summary>
+
+```
+200 OK
+{
+  user: {
+    _id: "1232ad5r251sda",
+    name: "Specific User",
+    img: "profilepic.png",
+    // only public information is given
+    profile: { 
+      major: 
+      house:
+      floor:
+      cca:
+      year:
+      bio:
+      interest:
+    }
+  }
+}
+```
+</details>
+
+---
+
+## Events
+
+### Create an event
+`POST /events`
+
+<details>
+  <summary>Authorization</summary>
+  
+  |  param   | Description |
+  | -------  | ----------- |
+  |  ```x-access-token```   | The event creator's valid Json Web Token |
+</details>
+<details>
+  <summary>Parameters in Body</summary>
+  
+  |  param   | Description |
+  | -------  | ----------- |
+  |  ```name```   | The new event's name  ```required``` |
+  | ```eventDate``` | The new event's date ```required``` |
+  |   ```ownerID```   | The event creator's userID ```required``` |
+  |  ```eventImage``` | The new event's banner image |
+  |  ```description```   | The new event's description |
+</details>
+
+<details>
+<summary>Response</summary>
+
+```201 Created```
+</details>
