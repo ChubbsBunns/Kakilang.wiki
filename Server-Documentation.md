@@ -239,7 +239,7 @@ isSuccessful: true
 
 <details>
 <summary> <h3>Update an event</h3></summary>
-`PATCH /events/:id`
+<h3><code>PATCH /events/:id</code></h3>
 
 <u>Authorization</u>
   
@@ -449,7 +449,7 @@ isSuccessful: true
 
 <details>
 <summary> <h3> Retrieve two user's convo </h3></summary>
-`GET /chatbox/user/:user1ID/:user2ID`
+<h3><code>GET /chatbox/user/:user1ID/:user2ID</code></h3>
 
 <u>Authorization</u>
   
