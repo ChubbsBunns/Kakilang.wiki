@@ -137,7 +137,7 @@ isSuccessful: true
   
 
 <details>
-<summary> <h3>Get all public users</h3> </summary
+<summary> <h3>Get all public users</h3> </summary>
 <h3><code>GET /users</code></h3>
 
 <u>Authorization</u>
