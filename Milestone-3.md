@@ -77,7 +77,7 @@ Profile pages have been minimally implemented that display the individual's prof
 
 ---
 
-## **Looking ahead beyond Orbital**  
+## **Looking Beyond Orbital**  
 Even though Milestone 3 has come to an end, we believe the following features may improve our website. Some of these features were initially planned but were ultimately not implemented due to complexity, knowledge, and time constraints.  
 
 - **Even more Customisable Profile & Event Pages**  
@@ -95,8 +95,18 @@ Allowing users to consolidate their social media into our website can make our w
 > _See our [User Guide](https://github.com/ChubbsBunns/Kakilang/wiki/User-Guide) and test it out for yourself at 
 [Kakilang!](https://kakilang.vercel.app/)_  
    
-Our UI/UX has changed significantly from Milestone 3 after accepting feedback from teams and our advisor. We have streamlined components using Material UI. Material UI not only helps to standardize the look of our components to fit a theme but is also highly customizable to break out of the website theme or default layout when necessary. Dylan's hand-drawn art also creates a more homebrew, fireside chat feel to our app in general and makes our website feel pretty original. With help from Material UI and our own custom configurations, the current website can actually display (landscape) on mobile pretty well even though the mobile experience was not the main focus of our design.  
-Some UI/UX ideas remain fundamentally the same from milestone 2. The left-to-right funnel design of the navigation bar, list of subjects, and box of activity is designed to be intuitive to new users and to be able to be quickly accessed by experienced users. The color scheme remains the same, in part due to project inertia, in part as we love the fireside chat feel of the warm colors.  
+Our UI/UX has changed significantly from Milestone 3 after accepting feedback from teams and our advisor.  
+- **Material UI**  
+We have streamlined components using Material UI. Material UI not only helps to standardize the look of our components to fit a theme but is also highly customizable to break out of the website theme or default layout when necessary. With help from Material UI and our own custom configurations, the current website can actually display (landscape) on mobile pretty well even though the mobile experience was not the main focus of our design.    
+- **Dylan's hand-drawn art**  
+His hand-drawn art has created a more homebrew, fireside chat feel to our app in general and makes our website feel pretty original. 
+  
+Some UI/UX ideas remain fundamentally the same from milestone 2. 
+- **Left-to-right funnel design**  
+The navigation bar, list of subjects, and box of activity is designed to be intuitive to new users and to be able to be quickly accessed by experienced users.  
+- **The color scheme remains the same**  
+This is in part due to project inertia and in part as we love the fireside chat feel of the warm colors.  
+
 For now due to security reasons, we have restricted user access to pages by typing in weblinks. This may frustrate experienced users as they are already familiar with the link structure of the website they want to access.
   
 We have based these changes on the [feedback](https://docs.google.com/document/d/1x0zmo2QKOk5KcIOLEi-oTFDYyWuU6ilD2SmB-rFvPwg/edit?usp=sharing) from some of our friends (tested using Vercel deployment) that could be potential users of our web app.  
@@ -150,7 +160,6 @@ MongoDB is used as our database to store user information and other details. As 
 </picture>  
   
 - **Github Issues & Projects**  
-  
 The Project is managed through Github Projects, which is a kanban-style board that automatically incorporates issues as tasks.   
 These issues are used to create, assign, update, and complete tasks like documentation creation, bug fixes, and feature implementation. This is a great help to our project as we can easily assign and communicate our individual progress to each other while keeping in mind the Milestone 2 deadline through the Github Milestone feature.  
 - **Git branching & merging**  
