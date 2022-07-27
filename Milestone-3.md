@@ -8,8 +8,10 @@ Other Milestone 3 requirements
 **Kakilang! Deployment and Technical Proof:** 
 - [https://kakilang.vercel.app/](https://kakilang.vercel.app/)
 - Test Accounts (will be deleted and revoked after 1 August):  
+_NOTE: You may be logged out if someone else logs in with these credentials (for security)_  
 email & pass: `testingMan@email.com`  
 email & pass: `newPerson@email.com`  
+
 - Please use a one time (throwaway) password if you want to register your own account  
 
 # **README**
@@ -135,7 +137,7 @@ Our team continues to use the **MERN** stack to develop our Kakilang! web-app.
 ReactJS and Material UI are used to create our interactive front-end. NodeJS, ExpressJS along with other modules are used to create our back-end. MongoDB is our database that stores semi-permanent information that is required. As we use MongoDB instead of firebase, we had to rely on Json Web Tokens and bcrypt for authentication, MongoDB models, and socketIO (websockets) for messaging and our own session authentication functions for token generation and token security.
   
 ### ReactJS
-Our front-end uses ReactJS to render dynamic web pages. We find ReactJS easy to use and its component-based system helpful in creating reusable code. You can view our expected app flow [here](https://github.com/ChubbsBunns/Kakilang/wiki/Milestone-2#uiux) as we have already explained and shown it above. 
+Our front-end uses ReactJS to render dynamic web pages. We find ReactJS easy to use and its component-based system helpful in creating reusable code. You can view our expected app flow [here](https://github.com/ChubbsBunns/Kakilang/wiki/Milestone-3#uiux) as we have already explained and shown it above. 
   
 ### NodeJS & ExpressJS
 >_See our new [Server Documentation](https://github.com/ChubbsBunns/Kakilang/wiki/Server-Documentation) for more details_  
