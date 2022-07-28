@@ -94,9 +94,11 @@ Dylan: 8h, William: 8h
 | Group Meeting: 2x8h (4:30pm to 12:30pm)<br>Summary:<br>1. Fixed some bugs in production<br>2. Prepared deliverables for Milestone 2<br>3. Received UI/UX feedback from potential users<br>4. Discussed future plans and potential UI/UX changes |
 
 ## Week 9: 04/07 - 10/07
-Dylan 9h, William 10h
-
-
+Dylan 9h, William 11h
+| 5 July                                                                                                                                   | 7 July                                                                                    | 9 July                                                                                                    |
+|------------------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------|
+| Dylan Ho: 5h (5pm to 10pm)<br>Summary: <br>1. Started reading up on Material UI, used Figma to try to redesign the application           | William: 6h (6pm to 12am)<br>Summary:<br>1. Continued refactoring the code in the system. | Dylan: 4h (10am to 2pm)<br>Summary:<br>1. Started implementing certain components of MUI into the webpage |
+| William: 5h (5pm to 10pm)<br>Summary:<br>1. Redesigned the code and then started to refactor it into the Lists, Boxes, images and fonts. | -                                                                                         | -                                                                                                         |
 ## Week 10: 11/07 - 17/07
 Dylan 9h, William 11h
 
