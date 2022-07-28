@@ -100,13 +100,24 @@ Dylan 9h, William 11h
 | Dylan Ho: 5h (5pm to 10pm)<br>Summary: <br>1. Started reading up on Material UI, used Figma to try to redesign the application           | William: 6h (6pm to 12am)<br>Summary:<br>1. Continued refactoring the code in the system. | Dylan: 4h (10am to 2pm)<br>Summary:<br>1. Started implementing certain components of MUI into the webpage |
 | William: 5h (5pm to 10pm)<br>Summary:<br>1. Redesigned the code and then started to refactor it into the Lists, Boxes, images and fonts. | -                                                                                         | -                                                                                                         |
 ## Week 10: 11/07 - 17/07
-Dylan 9h, William 11h
-
-## Week 11: 18/07 - 24/07
 Dylan 11h, William 12h
 
+| 11 July                                                                                                                             | 13 July                                                                                   | 15 July                                                                                            | 16 July                                                                                        |
+|-------------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------|
+| Dylan Ho: 5h (5pm to 10pm)<br>Summary: <br>1. Started editing the profile page with mui component, doing a complete redesign of it. | William: 6h (6pm to 12am)<br>Summary:<br>1. Continued refactoring the code in the system. | Dylan: 6h (2pm to 8pm)<br>Summary:<br>1. Restored functionality to login page. Started working on  | William: 6h (10am to 4pm)<br>Summary:<br>Started implementing the Create Events functionality  |
+
+## Week 11: 18/07 - 24/07
+Dylan 16h, William 19h
+|18 July                                                                                                                               | 19 July                                                                                           | 23 July                                                                                                                                           |
+|---------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------|
+| William: 5h (8pm to 1am)<br>Summary: <br>1. Reworked backend to ensure functionality of registration page<br>2. Started learning Jest | William: 6h (6pm to 12am)<br>Summary:<br>1. Used Jest to create test cases to check login errors. | Dylan: 6h (2pm to 8pm)<br>Summary:<br>1. Redesigned the editing profile and event page.                                                           |
+| Dylan:  4h (3pm to 7pm)<br>Summary:<br>1. Recreated the registration page UI                                                          | Dylan: 6h (10am to 12pm) (1pm to 3pm)<br>Summary:<br>1. Started redesigning the sidebar.          | William: 8h (1pm to 6pm) (9pm to 12pm)<br>Summary:<br>1. Reworked Axios routing due to new sidebar and used new backend method for login methods. |
+
 ## Week 12: 25/07 - 24/07
-Dylan 5h, William 6h
+Dylan 7h, William 9h
+| 25 July                                                                                                                                                                                                          |
+|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| William: 9h (9am to 12pm) (1pm to 5pm) (9pm to 11pm)<br>Summary: <br>1. Did another round of testing using Jest<br>2. Pushed all changes to Vercel<br>3. Checked for bugs<br>4. Created the Wiki for Milestone 3 |
+| Dylan: 7h (4pm to 11pm)<br>Summary:<br>1. Did up poster and video for milestone 3                                                                                                                                |
 
-
-Total hours- Dylan: 97h, William: 94.6h 
+Total hours- Dylan: 140h, William: 145.6h 
