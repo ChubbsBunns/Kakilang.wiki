@@ -93,5 +93,18 @@ Dylan: 8h, William: 8h
 |-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | Group Meeting: 2x8h (4:30pm to 12:30pm)<br>Summary:<br>1. Fixed some bugs in production<br>2. Prepared deliverables for Milestone 2<br>3. Received UI/UX feedback from potential users<br>4. Discussed future plans and potential UI/UX changes |
 
-Total hours- Dylan: 97h, William: 94.6h 
+## Week 9: 04/07 - 10/07
+Dylan 9h, William 10h
 
+
+## Week 10: 11/07 - 17/07
+Dylan 9h, William 11h
+
+## Week 11: 18/07 - 24/07
+Dylan 11h, William 12h
+
+## Week 12: 25/07 - 24/07
+Dylan 5h, William 6h
+
+
+Total hours- Dylan: 97h, William: 94.6h 
